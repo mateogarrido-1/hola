@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<!-- doctype: obliga al navegador a usar el modo estándar y no el modo quirks, que renderiza de forma impredecible -->
+<html lang="es">
+<!-- lang="es": los lectores de pantalla y los traductores necesitan saber el idioma principal para pronunciar bien el texto -->
+<head>
+  <!-- head: metadatos que configuran la página pero no se muestran en ella -->
+  <meta charset="UTF-8">
+  <!-- charset UTF-8: sin ella las tildes y la ñ se verían como símbolos rotos -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- viewport: en móviles evita que el navegador escale la página como si fuera de escritorio -->
+  <meta name="description" content="Hackathon de fin de semana organizado por la asociación de estudiantes de la UAX: 48 horas para crear proyectos en equipo.">
+  <!-- description: es el resumen que usan los buscadores al listar la página -->
+  <title>Hackathon UAX 2026 — Mateo Garrido</title>
+  <!-- title: es lo que se ve en la pestaña y lo que se guarda en favoritos -->
+</head>
+<body>
+  <!-- header: cabecera de la página con el título principal y el menú; agrupa la identidad del sitio y su navegación -->
+  <header>
+    <!-- h1 con id="inicio": único título principal, y sirve de destino del enlace "Volver arriba" -->
+    <h1 id="inicio">Hackathon UAX 2026</h1>
+    <!-- nav: marca semánticamente el bloque de navegación principal para tecnologías de apoyo -->
+    <nav>
+      <!-- ul: el menú es una lista de enlaces sin orden relevante -->
+      <ul>
+        <!-- Enlaces internos con #id: saltan a secciones de esta misma página sin recargarla -->
+        <li><a href="#informacion">Información</a></li>
+        <li><a href="#inscripcion">Inscripción</a></li>
+        <li><a href="#agenda">Agenda</a></li>
+        <!-- Reglamento: es externo, target="_blank" lo abre en pestaña nueva para no perder esta página; rel="noopener noreferrer" evita que la pestaña nueva controle la nuestra -->
+        <li><a href="https://developer.mozilla.org/es/docs/Web/HTML" target="_blank" rel="noopener noreferrer">Reglamento</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- main: contenido principal único de la página, distinto de cabecera y pie -->
+  <main>
+    <!-- section información: cada sección tiene id para que el menú pueda enlazarla -->
+    <section id="informacion">
+      <h2>Información</h2>
+      <!-- Párrafo descriptivo: contesta a la pregunta básica de qué es el evento -->
+      <p>El Hackathon UAX 2026 es un fin de semana de programación en el que equipos de estudiantes
+        convierten una idea en un proyecto funcional en 48 horas. Habrá mentores, comida y premios
+        para los mejores trabajos, y no hace falta experiencia previa.</p>
+      <!-- class="aviso": gancho para dar estilo después a los avisos; title muestra el texto al pasar el ratón sin ocupar espacio en la página -->
+      <p class="aviso" title="Plazas limitadas a 60 personas">Inscríbete cuanto antes.</p>
+      <!-- lang="en": marca el cambio de idioma para que el lector de pantalla use la pronunciación inglesa -->
+      <p lang="en">Bring your own laptop.</p>
+      <!-- ol: los requisitos son una lista ordenada porque los tres se comprueban en secuencia al acreditarse -->
+      <h3>Requisitos para participar</h3>
+      <ol>
+        <li>Ser estudiante matriculado en la universidad.</li>
+        <li>Venir con un portátil propio y su cargador.</li>
+        <li>Formar un equipo de 3 a 5 personas (o apuntarse y se asigna uno).</li>
+      </ol>
+      <!-- Volver arriba: enlace al id del h1 para no tener que desplazarse a mano en secciones largas -->
+      <p><a href="#inicio">Volver arriba</a></p>
+    </section>
+
+    <!-- section inscripción: contendrá el formulario (se rellena en la parte B) -->
+    <section id="inscripcion">
+      <h2>Inscripción</h2>
+    </section>
+
+    <!-- section agenda: contendrá la tabla del programa (se rellena en la parte B) -->
+    <section id="agenda">
+      <h2>Agenda</h2>
+    </section>
+  </main>
+
+  <!-- footer: pie con autoría y aviso legal, va fuera de main porque no es contenido principal -->
+  <footer>
+    <!-- &copy; es la entidad HTML del símbolo ©, así no depende de cómo se guarde el archivo -->
+    <p>&copy; 2026 — Mateo Garrido</p>
+  </footer>
+</body>
+</html>
